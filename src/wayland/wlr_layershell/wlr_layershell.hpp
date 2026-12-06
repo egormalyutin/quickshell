@@ -37,6 +37,8 @@ enum Enum : quint8 {
 	Top = 2,
 	/// Usually renders over fullscreen windows
 	Overlay = 3,
+
+	Middle = 4,
 };
 Q_ENUM_NS(Enum);
 
